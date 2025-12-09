@@ -1,13 +1,13 @@
-import { useState } from "react";
+import { Routes, Route } from "react-router-dom";
 import "./App.css";
+import HomePage from "../pages/HomePage.jsx";
 
 function App() {
-  const [count, setCount] = useState(0);
-
   return (
-    <>
-      <h1 className="text-blue-800 text-7xl">tailwind is active</h1>
-    </>
+    <Routes>
+      <Route path="/" Component={HomePage} />
+      <Route path="/home" Component={HomePage} />
+    </Routes>
   );
 }
 
